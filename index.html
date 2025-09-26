@@ -1,0 +1,143 @@
+<!doctype html>
+
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tons de Passado — Projeto Psicologia B</title>
+  <style>
+    @font-face {
+      font-family: 'The Season';
+      src: local('The Season');
+    }@font-face {
+  font-family: 'Ponce Lain';
+  src: local('Ponce Lain');
+}
+
+:root{
+  --title-box-bg: #d1c7f8;
+  --question-color: #7f48d9;
+  --intro-bg: #fff3e7;
+  --text-color: #000000;
+  --max-width: 980px;
+  --gap: 18px;
+}
+
+*{box-sizing: border-box}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color:var(--text-color);
+  background: #ffffff;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding:40px 16px;
+  display:flex;
+  justify-content:center;
+}
+
+.container{
+  width:100%;
+  max-width:var(--max-width);
+  display:flex;
+  flex-direction:column;
+  gap:var(--gap);
+}
+
+.header-row{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.title-box{
+  background:var(--title-box-bg);
+  padding:20px 24px;
+  border-radius:12px;
+  display:inline-block;
+  min-width:260px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.title-box h1{
+  margin:0;
+  font-family: 'The Season', Georgia, 'Times New Roman', serif;
+  color:var(--text-color);
+  font-size: clamp(28px, 6vw, 48px);
+  line-height:1;
+  letter-spacing:0.2px;
+}
+
+.question{
+  font-family: 'Ponce Lain', Georgia, 'Times New Roman', serif;
+  color:var(--question-color);
+  font-size: clamp(16px, 3.4vw, 20px);
+  margin:8px 0 0 0;
+  align-self:center;
+}
+
+.question-wrap{
+  display:flex;
+  align-items:center;
+}
+
+.intro{
+  background:var(--intro-bg);
+  padding:20px 22px;
+  border-radius:10px;
+  color:var(--text-color);
+  font-size:16px;
+  line-height:1.55;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+}
+
+.meta{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  align-items:center;
+  margin-top:6px;
+}
+
+.objective{
+  margin-top:6px;
+  padding:14px;
+  border-radius:8px;
+  background: #fff;
+  display:inline-block;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  font-size:15px;
+}
+
+@media (max-width:720px){
+  .header-row{flex-direction:column;align-items:flex-start}
+  .question{margin-left:4px}
+}
+
+  </style>
+</head>
+<body>
+  <div class="container"><div class="header-row">
+  <div class="title-box" role="banner" aria-label="Título do projeto">
+    <h1>Tons de Passado</h1>
+  </div>
+
+  <div class="question-wrap" aria-hidden="false">
+    <p class="question">existe alguma relação entre emoções, cores e memórias?</p>
+  </div>
+</div>
+
+<section class="intro" aria-labelledby="intro-title">
+  <h2 id="intro-title" style="margin:0 0 8px 0; font-size:18px; font-weight:600; font-family:inherit;">Introdução</h2>
+  <p>Este ensaio, proposto pela professora Carla Gonçalves, irá ser realizado no âmbito da disciplina de Psicologia B com o intuito de obter mais conhecimentos e esclarecer algumas dúvidas que atualmente ainda persistem na sociedade. De entre as várias que existem, queremos saber se existe alguma relação entre as cores que vemos, as emoções que sentimos e as memórias e emoções, às quais as mesmas nos remetem. (...)</p>
+
+  <div class="meta">
+    <div class="objective"><strong>Objetivo (Público-alvo):</strong> público-alvo: idosos</div>
+  </div>
+</section>
+
+  </div>
+</body>
+</html>
+
